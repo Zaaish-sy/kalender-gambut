@@ -8,7 +8,11 @@ Bukan alat peringatan resmi.
     npm run dev
 
 ## Tangkapan layar
-_(tambahkan setelah deploy)_
+Aplikasi: https://kalender-gambut.vercel.app
+
+![Halaman kalender](docs/kalender.png)
+![Halaman data dan imputasi](docs/data.png)
+![Halaman metodologi](docs/metodologi.png)
 
 ## Ringkasan
 RMSE / MAPE (10% data disembunyikan, 30 ulangan):
