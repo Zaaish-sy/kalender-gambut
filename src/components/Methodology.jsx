@@ -48,7 +48,7 @@ export default function Methodology() {
           Syam’ani (2025), Pemrosesan Citra Penginderaan Jauh Berbasis Python
           dan Google Earth Engine, Vol. 1, ULM Press, Bab III.
         </li>
-        <li>Pustaka: React dan Vite.</li>
+        <li>Pustaka: React, Vite, lucide-react. Font: Plus Jakarta Sans (Google Fonts).</li>
       </ul>
     </article>
   );

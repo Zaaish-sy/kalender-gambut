@@ -31,7 +31,7 @@ tercantum, proyeksi hanya ekstrapolasi tren muka air.
 
 ## Sumber dan pustaka
 - Data Sabangau dari dosen
-- React, Vite, Google Fonts (Bricolage Grotesque, Source Sans 3)
+- React, Vite, lucide-react, font Plus Jakarta Sans (Google Fonts)
 - Mahdiyasa dkk. (2025), doi:10.1016/j.ecoinf.2025.103532; Taufik dkk. (2022)
 - github.com/mellygsln/peatfr (acuan alur, kode tidak disalin)
 - Syam'ani (2025), Vol. 1, ULM Press

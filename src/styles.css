@@ -1113,3 +1113,7 @@ select {
   max-height: 22rem;
   overflow: auto;
 }
+
+.calendar-panel {
+  grid-column: 1 / -1;
+}
